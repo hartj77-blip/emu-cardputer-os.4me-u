@@ -23,6 +23,18 @@ install and no account to make, and nothing is kept between visits.
 
 The guide under the device on the page has the rest: every key, and what each app does.
 
+## Videos
+
+Two how-to videos, recorded in this simulator with every key press shown. They're in
+[`videos/`](videos) and published with the page:
+
+- [Install and use ZeroOS](https://hartj77-blip.github.io/emu-cardputer-os.4me-u/videos/zeroos-install-and-use.mp4) (6 min): download, check and write the
+  image, the first boot and welcome tour, Wi-Fi, time zone, and everyday use.
+- [The apps guide](https://hartj77-blip.github.io/emu-cardputer-os.4me-u/videos/zeroos-apps-guide.mp4) (4 min): installing, updating and removing apps,
+  adding your own sources, and publishing your own apps.
+
+The music in both was generated for them.
+
 ## How the page is built
 
 This repository only hosts the page. The code is in
