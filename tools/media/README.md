@@ -76,10 +76,18 @@ size, sharp pixels):
 ```sh
 node shots.js                                   # from the published page
 node shots.js http://localhost:8765/index.html  # or from a local build
-cp shots/*.png ../CardPuter-Apps.4ME-U/docs/screens/
+find shots -name '*.png' ! -name home.png -exec cp {} ../CardPuter-Apps.4ME-U/docs/screens/ \;
 ```
 
-The apps it takes are listed at the top of `shots.js`. Change that list and the README's table
+The OS README has a smaller strip, `docs/screens/` in the OS repository: the home screen and
+Jellyfin, Remote, Media, DigiCam and Pi-hole from the same set. `shots.js` saves the home screen
+first, as the page starts, before any key is pressed.
+
+```sh
+cp shots/{home,jellyfin,remote,media,camera,pihole}.png ../CardPuter-OS.4ME-U/docs/screens/
+```
+
+The apps it takes are listed at the top of `shots.js`. Change that list and the READMEs' tables
 together.
 
 ## 3. Rebuild a video
