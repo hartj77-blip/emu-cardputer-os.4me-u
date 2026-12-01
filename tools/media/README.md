@@ -1,7 +1,7 @@
 # The README clips and videos
 
-Everything here records the GIFs in the OS and Apps READMEs and the two videos in `videos/`, from
-this simulator. When a screen changes, record its clip again instead of describing the change in
+Everything here records the GIFs in the OS and Apps READMEs, the app screenshots in the Apps
+README and the two videos in `videos/`, from this simulator. When a screen changes, record its clip again instead of describing the change in
 words.
 
 Each clip taps the keys on the drawn Cardputer, so the recording shows the key being pressed large
@@ -66,6 +66,21 @@ one key more.
 
 Every app is already installed in the simulator, so `g_install` removes Compass in its setup and
 records installing it again.
+
+## Take the app screenshots
+
+The Apps README's "A look at the apps" gallery is `docs/screens/<id>.png` in the Apps repository,
+taken by `shots.js`. It opens each app from All apps and saves the screen at 640 x 340 (twice its
+size, sharp pixels):
+
+```sh
+node shots.js                                   # from the published page
+node shots.js http://localhost:8765/index.html  # or from a local build
+cp shots/*.png ../CardPuter-Apps.4ME-U/docs/screens/
+```
+
+The apps it takes are listed at the top of `shots.js`. Change that list and the README's table
+together.
 
 ## 3. Rebuild a video
 
