@@ -37,8 +37,10 @@ Two how-to videos, recorded in this simulator with every key press shown. They'r
 
 This repository only hosts the page. The code is in
 [CardPuter-OS.4ME-U](https://github.com/hartj77-blip/CardPuter-OS.4ME-U) (`web/`), and
-`.github/workflows/pages.yml` checks every 5 minutes and rebuilds the page when either repository's `main`
-branch has changed, so a change is live within about 5-15 minutes. It runs the OS's `web/build.sh` with
+`.github/workflows/pages.yml` rebuilds the page when either repository's `main` branch has changed. It
+is scheduled every 5 minutes, but GitHub runs it much less often than that (lately every 6 to 15
+hours), so a change can take that long to show here. Running **Pages** by hand from the Actions tab
+builds it at once. It runs the OS's `web/build.sh` with
 `ZS_APPS` pointing at a checkout of the Apps repository, which compiles every app into the page.
 The Apps tab's list (`apps.json`) comes from
 [CardPuter-Apps.4ME-U](https://github.com/hartj77-blip/CardPuter-Apps.4ME-U) the same way, written by
