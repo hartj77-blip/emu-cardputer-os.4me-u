@@ -5,8 +5,10 @@
 const { chromium } = require('playwright');
 const fs = require('fs');
 // [file name, what to type in All apps]: the gallery in the Apps README
-const APPS = [['clock','clock'],['files','files'],['media','media'],['jellyfin','jellyfin'],['camera','digicam'],
-  ['compass','compass'],['sysmon','system'],['pihole','pi-hole'],['car','car'],['remote','remote'],['rf','rf tools'],['recorder','recorder']];
+const APPS = [['clock','clock'],['files','files'],['notes','notes'],['browser','browser'],['sysmon','system'],['compass','compass'],
+  ['media','media'],['jellyfin','jellyfin'],['recorder','recorder'],['camera','digicam'],['car','car'],['car2','car v2'],
+  ['remote','remote'],['desktop','remote desktop'],['dock','dock'],['sync','sync'],['tether','tether'],['router','router'],
+  ['pihole','pi-hole'],['net','net tools'],['mesh','mesh'],['grove','grove'],['rf','rf tools'],['flasher','esp flasher']];
 const url = process.argv[2] || 'https://hartj77-blip.github.io/emu-cardputer-os.4me-u/';
 (async () => {
   const b = await chromium.launch();
