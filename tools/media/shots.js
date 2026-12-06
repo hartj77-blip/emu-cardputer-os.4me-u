@@ -8,7 +8,7 @@ const fs = require('fs');
 const APPS = [['clock','clock'],['files','files'],['notes','notes'],['browser','browser'],['sysmon','system'],['compass','compass'],
   ['media','media'],['jellyfin','jellyfin'],['recorder','recorder'],['camera','digicam'],['car','car'],['car2','car v2'],
   ['remote','remote'],['desktop','remote desktop'],['dock','dock'],['sync','sync'],['tether','tether'],['router','router'],
-  ['pihole','pi-hole'],['net','net tools'],['mesh','mesh'],['grove','grove'],['rf','rf tools'],['flasher','esp flasher']];
+  ['pihole','pi-hole'],['net','net tools'],['mesh','mesh'],['reticulum','reticulum'],['grove','grove'],['rf','rf tools'],['flasher','esp flasher']];
 const url = process.argv[2] || 'https://hartj77-blip.github.io/emu-cardputer-os.4me-u/';
 (async () => {
   const b = await chromium.launch();
