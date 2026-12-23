@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jellyfin on the Cardputer Zero | ZeroOS</title>
+<meta name="description" content="A Jellyfin client for the M5Stack Cardputer Zero (CardputerZero): play your own music, movies and shows from your server. Open source, part of ZeroOS.">
+<link rel="canonical" href="https://hartj77-blip.github.io/emu-cardputer-os.4me-u/jellyfin/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ZeroOS">
+<meta property="og:title" content="Jellyfin on the Cardputer Zero">
+<meta property="og:description" content="A Jellyfin client for the M5Stack Cardputer Zero (CardputerZero): play your own music, movies and shows from your server. Open source, part of ZeroOS.">
+<meta property="og:url" content="https://hartj77-blip.github.io/emu-cardputer-os.4me-u/jellyfin/">
+<meta property="og:image" content="https://hartj77-blip.github.io/emu-cardputer-os.4me-u/img/jellyfin.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../page.css">
+</head>
+<body>
+<main>
+<a href="../">ZeroOS simulator</a>
+<h1>Jellyfin on the Cardputer Zero</h1>
+<p>ZeroOS has a <a href="https://jellyfin.org">Jellyfin</a> client made for the Cardputer Zero's 320 x 170 screen and keyboard. It plays music and video from every library on your own server.</p>
+<figure>
+  <img src="../img/jellyfin.png" width="640" height="340" alt="The Jellyfin app on ZeroOS">
+  <figcaption>Taken on a real Cardputer Zero.</figcaption>
+</figure>
+<p><a class="go" href="../">Try ZeroOS in your browser</a></p>
+
+<h2>What it does</h2>
+<ul>
+  <li>Cover art, Continue Watching, Next Up, and what's new in each library</li>
+  <li>A search that finds as you type</li>
+  <li>A full player for music, with a now-playing bar along the bottom</li>
+  <li>Sign in with Quick Connect (scan a QR code or enter six digits), or with a password</li>
+  <li>Works away from home over Tailscale</li>
+</ul>
+
+<h2>What you need</h2>
+<p>You need a Jellyfin server of your own. The app finds servers on your network, or you can type an address.</p>
+<p>It runs on the Cardputer Zero only. The original Cardputer and the Cardputer ADV have an ESP32 inside and can't run ZeroOS.</p>
+
+<h2>Install it</h2>
+<ol>
+  <li><a href="https://github.com/hartj77-blip/CardPuter-OS.4ME-U#install">Put ZeroOS on a microSD card</a> and start the Cardputer Zero from it.</li>
+  <li>Get online, then open <strong>Apps</strong>.</li>
+  <li>Pick <strong>Jellyfin</strong> and press Enter.</li>
+</ol>
+<p>The <a href="https://github.com/hartj77-blip/CardPuter-Apps.4ME-U/blob/main/apps/jellyfin/README.md">Jellyfin guide</a> covers every screen and key.</p>
+
+<h2>Is it safe to install?</h2>
+<p>ZeroOS and its apps are open source, and built and tested in public by GitHub Actions. OS updates are signed, and each app download is checked against its SHA-256 before it's installed. <a href="https://github.com/hartj77-blip/CardPuter-OS.4ME-U#security-and-what-you-are-trusting">What you are trusting</a> has the details.</p>
+
+<footer>
+<p>Also on ZeroOS: <a href="../tailscale/">Tailscale and Headscale</a> · <a href="../meshtastic/">Meshtastic</a></p>
+<p>This is a community project. It isn't made, endorsed or supported by M5Stack or the projects named here.</p>
+</footer>
+</main>
+</body>
+</html>

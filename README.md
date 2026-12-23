@@ -1,4 +1,4 @@
-# ZeroOS in your browser
+# ZeroOS in your browser: a Cardputer Zero emulator
 
 **Try it: https://hartj77-blip.github.io/emu-cardputer-os.4me-u/**
 
@@ -32,6 +32,19 @@ Two how-to videos, recorded in this simulator with every key press shown. They'r
   image, the first boot and welcome tour, Wi-Fi, time zone, shortcuts, and everyday use.
 - [The apps guide](https://hartj77-blip.github.io/emu-cardputer-os.4me-u/videos/zeroos-apps-guide.mp4) (4 min): installing, updating and removing apps,
   adding your own sources, and publishing your own apps.
+
+## Pages about single apps
+
+Short pages for people looking for one thing on the Cardputer Zero (CardputerZero), in
+[`pages/`](pages) and published with the simulator:
+
+- [Jellyfin](https://hartj77-blip.github.io/emu-cardputer-os.4me-u/jellyfin/)
+- [Tailscale and Headscale](https://hartj77-blip.github.io/emu-cardputer-os.4me-u/tailscale/)
+- [Meshtastic](https://hartj77-blip.github.io/emu-cardputer-os.4me-u/meshtastic/)
+
+`pages/` also has the picture shown when the simulator is shared (`card.png`) and the
+`sitemap.xml` for search engines. The facts come from each app's guide in the Apps repository, so
+when an app changes there, check its page here. A new page needs a line in `sitemap.xml`.
 
 ## How the page is built
 
@@ -71,7 +84,7 @@ everything credited there is in the page too. These are what the page itself is 
 | [Emscripten](https://github.com/emscripten-core/emscripten) 3.1.74, set up by [setup-emsdk](https://github.com/mymindstorm/setup-emsdk) | Compiling ZeroOS and the apps to WebAssembly | MIT / UIUC |
 | [LVGL](https://github.com/lvgl/lvgl) 9.2.2 | Drawing ZeroOS's screen | MIT |
 | The [Ubuntu font](https://design.ubuntu.com/font) and [Font Awesome 5 Free](https://github.com/FortAwesome/Font-Awesome) (as bundled with LVGL) | ZeroOS's text and icons | Ubuntu Font Licence; icons CC BY 4.0, font SIL OFL 1.1 |
-| [Space Grotesk](https://fonts.google.com/specimen/Space+Grotesk), [Inter](https://fonts.google.com/specimen/Inter), [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) (Google Fonts) | The page around the device | SIL OFL 1.1 |
+| [Space Grotesk](https://fonts.google.com/specimen/Space+Grotesk), [Inter](https://fonts.google.com/specimen/Inter), [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) (Google Fonts) | The page around the device; Inter also in `pages/card.png` | SIL OFL 1.1 |
 | Ansel Adams' photographs from the U.S. National Archives ([79-AA-T14](https://commons.wikimedia.org/wiki/File:Ansel_Adams_-_National_Archives_79-AA-T14.jpg), [79-AA-G01](https://commons.wikimedia.org/wiki/File:Adams_The_Tetons_and_the_Snake_River.jpg)) | The home and lock screen wallpapers | Public domain |
 | [M5Stack's documentation](https://docs.m5stack.com/en/CardputerZero) and [board drivers](https://github.com/m5stack/m5stack-linux-dtoverlays) | The drawing of the device, and how its keyboard behaves | See those pages |
 | [GitHub Pages](https://pages.github.com) | Hosting the page | |
