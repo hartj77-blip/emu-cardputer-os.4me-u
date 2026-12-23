@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tailscale and Headscale on the Cardputer Zero | ZeroOS</title>
+<meta name="description" content="Use Tailscale or your own Headscale server on the M5Stack Cardputer Zero (CardputerZero): SSH, mosh, remote desktop and Taildrop. Open source, part of ZeroOS.">
+<link rel="canonical" href="https://hartj77-blip.github.io/emu-cardputer-os.4me-u/tailscale/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ZeroOS">
+<meta property="og:title" content="Tailscale and Headscale on the Cardputer Zero">
+<meta property="og:description" content="Use Tailscale or your own Headscale server on the M5Stack Cardputer Zero (CardputerZero): SSH, mosh, remote desktop and Taildrop. Open source, part of ZeroOS.">
+<meta property="og:url" content="https://hartj77-blip.github.io/emu-cardputer-os.4me-u/tailscale/">
+<meta property="og:image" content="https://hartj77-blip.github.io/emu-cardputer-os.4me-u/img/remote.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../page.css">
+</head>
+<body>
+<main>
+<a href="../">ZeroOS simulator</a>
+<h1>Tailscale and Headscale on the Cardputer Zero</h1>
+<p>The Remote app in ZeroOS makes the Cardputer Zero a pocket screen and keyboard for your bigger computers. It connects through <a href="https://tailscale.com">Tailscale</a>, or a <a href="https://headscale.net">Headscale</a> server you run yourself, without port forwarding.</p>
+<figure>
+  <img src="../img/remote.png" width="640" height="340" alt="The Remote app on ZeroOS">
+  <figcaption>Taken in the browser simulator, so the names and numbers are made up.</figcaption>
+</figure>
+<p><a class="go" href="../">Try ZeroOS in your browser</a></p>
+
+<h2>What it does</h2>
+<ul>
+  <li>Sign in by scanning a QR code with your phone, or with an auth key</li>
+  <li>SSH or mosh to any of your devices</li>
+  <li>Remote desktop over VNC or RDP, with the Remote Desktop app</li>
+  <li>Send and receive files with Taildrop</li>
+  <li>Runs only when needed by default, to save memory and battery</li>
+</ul>
+
+<h2>What you need</h2>
+<p>SSH and mosh also need the Terminal app, and the computer you connect to needs an SSH server. Taildrop on Headscale depends on your server's version and settings.</p>
+<p>It runs on the Cardputer Zero only. The original Cardputer and the Cardputer ADV have an ESP32 inside and can't run ZeroOS.</p>
+
+<h2>Install it</h2>
+<ol>
+  <li><a href="https://github.com/hartj77-blip/CardPuter-OS.4ME-U#install">Put ZeroOS on a microSD card</a> and start the Cardputer Zero from it.</li>
+  <li>Get online, then open <strong>Apps</strong>.</li>
+  <li>Pick <strong>Remote</strong> and press Enter.</li>
+</ol>
+<p>The <a href="https://github.com/hartj77-blip/CardPuter-Apps.4ME-U/blob/main/apps/remote/README.md">Remote guide</a> covers every screen and key.</p>
+
+<h2>Is it safe to install?</h2>
+<p>ZeroOS and its apps are open source, and built and tested in public by GitHub Actions. OS updates are signed, and each app download is checked against its SHA-256 before it's installed. <a href="https://github.com/hartj77-blip/CardPuter-OS.4ME-U#security-and-what-you-are-trusting">What you are trusting</a> has the details.</p>
+
+<footer>
+<p>Also on ZeroOS: <a href="../jellyfin/">Jellyfin</a> · <a href="../meshtastic/">Meshtastic</a></p>
+<p>This is a community project. It isn't made, endorsed or supported by M5Stack or the projects named here.</p>
+</footer>
+</main>
+</body>
+</html>
